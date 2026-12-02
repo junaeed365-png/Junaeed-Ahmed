@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-label="Junaeed Ahmed, software engineering and AI research"><defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10131c"/><stop offset="1" stop-color="#171327"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#3e2968" stop-opacity=".9"/><stop offset="1" stop-color="#161322" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#a7a3ca" stroke-opacity=".07"/></pattern>
+</defs><rect x="0" y="0" width="960" height="320" rx="14" fill="url(#bg)"/>
+<rect x="0" y="0" width="960" height="320" rx="14" fill="url(#grid)"/>
+<rect x="1" y="1" width="958" height="318" rx="13" fill="none" stroke="#403950"/>
+<circle cx="775" cy="137" r="150" fill="url(#glow)"/>
+<path d="M26 47V26H47 M913 26H934V47 M26 273V294H47 M913 294H934V273" fill="none" stroke="#747085" stroke-width="1.2"/>
+<g font-family="DejaVu Sans Mono, monospace" font-size="12" letter-spacing="2">
+<rect x="42" y="34" width="7" height="7" rx="2" fill="#d4fa83"/>
+<text x="60" y="42" fill="#d4fa83">INDEPENDENT DEVELOPER / BD</text>
+<text x="916" y="42" text-anchor="end" fill="#a59db8" font-size="11" letter-spacing="1">FIELD NOTES / 01</text></g>
+<g font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" letter-spacing="-2">
+<text x="38" y="122" font-size="66" fill="#f5f3fa">Junaeed</text>
+<text x="38" y="188" font-size="66" fill="#c2a7ff">Ahmed<tspan fill="#d4fa83">.</tspan></text></g>
+<text x="43" y="224" font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#c1bdcf">Software across platforms. Models from data.</text>
+<path d="M43 248H917" stroke="#454052"/>
+<g font-family="DejaVu Sans Mono, monospace" font-size="11" letter-spacing="1.2" fill="#a6a1b6"><text x="43" y="271">DAILY DRIVER</text><text x="333" y="271">CURRENT INTEREST</text><text x="620" y="271">RESEARCH</text></g>
+<g font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700"><text x="43" y="292" fill="#f3effa">Python</text><text x="333" y="292" fill="#d4fa83">Rust</text><text x="620" y="292" fill="#c2a7ff">LLMs / MLOps</text></g>
+<g transform="translate(775 142)" fill="none" stroke="#625b79" stroke-width="1"><circle r="109" stroke-dasharray="2 7"/><circle r="94" stroke-opacity=".5"/><path d="M-119 0H-111M111 0H119M0 -119V-111M0 111V119"/></g><g transform="translate(775 142)"><g transform="rotate(18.00000)"><animateTransform attributeName="transform" type="rotate" from="18" to="378" dur="8s" repeatCount="indefinite"/><ellipse rx="91" ry="31" fill="none" stroke="#c2a7ff" stroke-width="1.7" opacity="0.9"/><path d="M-91 0 A91 31 0 0 1 0 -31" fill="none" stroke="#c2a7ff" stroke-width="3" stroke-linecap="round"/><circle r="4.4" fill="#c2a7ff"><animateMotion dur="4s" repeatCount="indefinite" path="M91 0 A91 31 0 1 1 -91 0 A91 31 0 1 1 91 0"/></circle></g><g transform="rotate(78.00000)"><animateTransform attributeName="transform" type="rotate" from="78" to="-282" dur="8s" repeatCount="indefinite"/><ellipse rx="85" ry="39" fill="none" stroke="#9278dc" stroke-width="1.7" opacity="0.88"/><path d="M-85 0 A85 39 0 0 1 0 -39" fill="none" stroke="#9278dc" stroke-width="3" stroke-linecap="round"/><circle r="4.4" fill="#9278dc"><animateMotion dur="4s" repeatCount="indefinite" path="M85 0 A85 39 0 1 1 -85 0 A85 39 0 1 1 85 0"/></circle></g><g transform="rotate(139.00000)"><animateTransform attributeName="transform" type="rotate" from="139" to="859" dur="8s" repeatCount="indefinite"/><ellipse rx="80" ry="25" fill="none" stroke="#d4fa83" stroke-width="1.7" opacity="0.76"/><path d="M-80 0 A80 25 0 0 1 0 -25" fill="none" stroke="#d4fa83" stroke-width="3" stroke-linecap="round"/><circle r="4.4" fill="#d4fa83"><animateMotion dur="4s" repeatCount="indefinite" path="M80 0 A80 25 0 1 1 -80 0 A80 25 0 1 1 80 0"/></circle></g><circle r="28" fill="#171522" stroke="#a990f1" stroke-width="1.4"/><circle r="23" fill="none" stroke="#443a5d"/><path d="M-12 -10V5Q-12 12 -19 12H-21 M-1 12L9 -12L19 12 M3 4H15" fill="none" stroke="#d4fa83" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g></svg>
