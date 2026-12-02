@@ -1,148 +1,91 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="Junaeed Ahmed — Independent Dev Lab"/>
+<img src="./banner.gif" alt="Junaeed Ahmed — software across platforms, models from data; Python, Rust, LLMs and MLOps. Animated orbital JA monogram." width="960" />
 
-<br>
-
-[OVERVIEW](#overview) · [ARSENAL](#arsenal) · [THE LAB](#the-lab) · [ABOUT](#about)
+[**Field notes**](#field-notes) · [**Technical stack**](#technical-stack) · [**Engineering**](#engineering) · [**Research**](#research) · [**Work**](#work)
 
 </div>
 
----
+## Field notes
 
-## Overview
+I'm Junaeed Ahmed, a CSE student in Bangladesh. Most of my work is in Python. Lately, I've been spending more time with Rust and exploring systems programming.
 
-**Curiosity got me into coding.
-Building things kept me here.**
+I've built Android apps, Linux applications and Windows executables. I also work on datasets, LLM training and database management. I'm drawn to projects where the interesting part is figuring out how to build something, not just implementing a predefined solution.
 
-Python is home. Rust is the rabbit hole I'm
-currently going down. Somewhere along the way,
-I picked up TypeScript, Java and a habit of
-building software for whatever platform needs it.
+## Technical stack
 
-I like taking a "what if" and seeing how far
-I can go with it.
+<img src="./stack.svg" alt="Languages: Python, Rust, C, C++, C#, Java, TypeScript. Applications: Flutter, React Native, Android, Linux, Windows. AI and data: LLM training, dataset creation, database management. Research: MLOps and large language models." width="960" />
 
-## Arsenal
+| Area | Experience and interests |
+| :--- | :--- |
+| Everyday development | Python |
+| Current learning focus | Rust, systems programming |
+| Additional languages | C, C++, C#, Java, TypeScript |
+| Application frameworks | Flutter, React Native |
+| Target platforms | Android, Linux, Windows |
+| AI and data | End-to-end LLM training, dataset creation, database management |
 
-<div align="center">
+## Engineering
 
-<img src="https://skillicons.dev/icons?i=python,rust,ts,java&theme=dark" />
+<details open>
+<summary><strong>01 / AI &amp; data engineering</strong></summary>
 
-<br><br>
+I can take an LLM training project from dataset creation and preparation through model training. My current research interests extend into MLOps and the engineering of LLM workflows.
 
-![Python](https://img.shields.io/badge/PYTHON-PRIMARY-CAFF65?style=flat-square&labelColor=171721)
-![Rust](https://img.shields.io/badge/RUST-EXPLORING-B19BFF?style=flat-square&labelColor=171721)
-
-</div>
-
-<details>
-<summary><b>Inspect developer configuration</b></summary>
-
-```toml
-[developer]
-name = "Junaeed Ahmed"
-location = "Bangladesh"
-primary = "Python"
-current_focus = "Rust"
-languages = ["Python", "Rust", "TypeScript", "Java"]
-
-[build_targets]
-linux = true
-android = true
-windows = true
-
-[preferences]
-conventional = false
-experimental = true
-curiosity = "unlimited"
-```
-
-</details>
-
-## The Lab
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 01 / Desktop
-
-Linux applications, native tools and Windows
-executable software.
-
-</td>
-<td width="50%" valign="top">
-
-### 02 / Mobile
-
-Android applications and practical mobile
-software.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 03 / Experimental
-
-Unconventional ideas and innovative
-engineering projects.
-
-</td>
-<td width="50%" valign="top">
-
-### 04 / Systems
-
-Exploring Rust, efficient software and
-systems programming.
-
-</td>
-</tr>
-</table>
-
-<!-- Link your actual projects and releases here -->
-
-## About
-
-<details>
-<summary><b>Behind the keyboard</b></summary>
-
-I'm a CSE student from Bangladesh who enjoys
-tinkering with software, exploring unfamiliar
-technologies and turning unusual ideas into
-actual applications.
-
-I'm particularly interested in building
-things that don't already have an obvious
-solution.
+- Dataset creation and preparation
+- End-to-end large language model training
+- Model training workflows
+- Database management and application data
 
 </details>
 
 <details>
-<summary><b>What's keeping me curious?</b></summary>
+<summary><strong>02 / Software &amp; systems</strong></summary>
 
-- Rust and systems programming
-- Cross-platform software
-- Native applications
-- Experimental engineering
-- Innovative technical projects
+Python is my everyday tool. I've also worked with C, C++, C#, Java and TypeScript. Rust is my current learning focus, particularly for native and systems-oriented software.
 
 </details>
+
+<details>
+<summary><strong>03 / Applications across platforms</strong></summary>
+
+| Platform | Work |
+| :--- | :--- |
+| Android | Mobile applications |
+| Linux | Desktop applications and tools |
+| Windows | Executable applications |
+
+Flutter and React Native are also part of my development toolkit.
+
+</details>
+
+<details>
+<summary><strong>04 / Database management</strong></summary>
+
+Experience working with databases, organizing data and managing application data. I approach data management as part of the software development process, not as an isolated task.
+
+</details>
+
+## Research
+
+**In progress · MLOps and large language models**
+
+I'm currently involved in confidential research in this area. I'm keeping the project details, methods, datasets and findings private for now.
+
+## Work
+
+My work spans mobile and desktop software, AI and experimental engineering. Public projects and releases can be explored through the repositories on this profile.
+
+<!--
+When you have public projects you want to highlight, add them here.
+Use actual repository links, a one-sentence project description, and an optional screenshot.
+Never publish confidential research details here.
+-->
 
 ---
 
 <div align="center">
 
-```python
-while curious:
-    experiment()
-    build()
-    learn()
-```
-
-**JA / LAB**
-
-<sub>Always a work in progress.</sub>
+<sub>JUNAEED AHMED / SOFTWARE · SYSTEMS · INTELLIGENCE</sub>
 
 </div>
