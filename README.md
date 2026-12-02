@@ -1,91 +1,131 @@
 <div align="center">
 
-<img src="./banner.svg" alt="Junaeed Ahmed — software across platforms, models from data; Python, Rust, LLMs and MLOps. Animated orbital JA monogram." width="960" />
+<img src="./banner.svg" width="960" alt="Junaeed Ahmed — Python, Rust, LLMs and MLOps" />
 
-[**Field notes**](#field-notes) · [**Technical stack**](#technical-stack) · [**Engineering**](#engineering) · [**Research**](#research) · [**Work**](#work)
+[Field notes](#field-notes) · [Engineering map](#engineering-map) · [Stack](#technical-stack) · [AI](#ai--data-engineering) · [Security](#security--reverse-engineering) · [Applications](#applications) · [Research](#research) · [Activity](#activity) · [Contact](#contact)
 
 </div>
 
 ## Field notes
 
-I'm Junaeed Ahmed, a CSE student in Bangladesh. Most of my work is in Python. Lately, I've been spending more time with Rust and exploring systems programming.
+I'm Junaeed Ahmed, a CSE student from Bangladesh. I spend most of my development time in Python, and recently I've been getting into Rust. I like working across different layers of software — from an application someone can install to the datasets and models behind an AI system, or the internals of a compiled program.
 
-I've built Android apps, Linux applications and Windows executables. I also work on datasets, LLM training and database management. I'm drawn to projects where the interesting part is figuring out how to build something, not just implementing a predefined solution.
+I've built Android apps, Linux applications and Windows executables. Alongside application development, I work with LLM training, dataset creation, databases and cybersecurity. I tend to gravitate towards unusual projects that leave room for experimentation.
+
+## Engineering map
+
+<img src="./pixels.svg" width="960" alt="Junaeed Ahmed in Bangladesh — animated map of Python, Rust, LLM training, confidential MLOps research, Ghidra and security, cross-platform applications, and database management" />
+
+<sub>Each highlighted row represents a different area of my work or learning. The moving pixels are a visual explanation, not live system activity or GitHub contribution statistics.</sub>
 
 ## Technical stack
 
-<img src="./stack.svg" alt="Languages: Python, Rust, C, C++, C#, Java, TypeScript. Applications: Flutter, React Native, Android, Linux, Windows. AI and data: LLM training, dataset creation, database management. Research: MLOps and large language models." width="960" />
+<img src="./stack.svg" width="960" alt="Python, Rust, C, C++, C#, Java, TypeScript, Flutter, React Native, Android, Linux, Windows, LLM training, datasets, database management and Ghidra" />
 
-| Area | Experience and interests |
+<details>
+<summary><strong>Languages and development background</strong></summary>
+
+| Category | Technologies |
 | :--- | :--- |
-| Everyday development | Python |
-| Current learning focus | Rust, systems programming |
+| Primary language | Python |
+| Current area of interest | Rust, systems programming |
 | Additional languages | C, C++, C#, Java, TypeScript |
 | Application frameworks | Flutter, React Native |
 | Target platforms | Android, Linux, Windows |
-| AI and data | End-to-end LLM training, dataset creation, database management |
+| AI and data | LLM training, dataset creation, database management |
+| Security | Ghidra, reverse engineering, offensive security |
 
-## Engineering
+</details>
+
+## AI & data engineering
+
+<img src="./ai.svg" width="960" alt="Conceptual LLM engineering pipeline: dataset creation, training, evaluation and MLOps" />
+
+I can create datasets and carry out end-to-end large language model training. I'm interested in what happens beyond the model itself: how the data is prepared, how training is organized, and how the surrounding engineering workflow can be improved.
 
 <details open>
-<summary><strong>01 / AI &amp; data engineering</strong></summary>
+<summary><strong>Dataset engineering and LLM training</strong></summary>
 
-I can take an LLM training project from dataset creation and preparation through model training. My current research interests extend into MLOps and the engineering of LLM workflows.
-
-- Dataset creation and preparation
-- End-to-end large language model training
-- Model training workflows
+- Dataset creation and preparation for model training
+- End-to-end LLM training and training workflows
 - Database management and application data
+- Exploring model evaluation, deployment and MLOps
 
 </details>
 
 <details>
-<summary><strong>02 / Software &amp; systems</strong></summary>
+<summary><strong>Database management</strong></summary>
 
-Python is my everyday tool. I've also worked with C, C++, C#, Java and TypeScript. Rust is my current learning focus, particularly for native and systems-oriented software.
+I have experience working with databases and managing application data. I treat data organization as part of the engineering process, whether the goal is an application or an AI project.
 
 </details>
 
-<details>
-<summary><strong>03 / Applications across platforms</strong></summary>
+## Security & reverse engineering
 
-| Platform | Work |
+<img src="./security.svg" width="960" alt="Illustrative binary view and control-flow diagram, inspired by reverse engineering" />
+
+Cybersecurity is another area I work in. I use Ghidra for reverse engineering and have experience with offensive security tasks. I am interested in understanding what software does beneath its source-level abstractions and how weaknesses can be identified.
+
+<details>
+<summary><strong>Security interests and tooling</strong></summary>
+
+- Ghidra and reverse engineering
+- Binary analysis and understanding compiled software
+- Offensive security and security testing in authorized environments
+- Exploring software behavior and security weaknesses
+
+</details>
+
+## Applications
+
+<img src="./platforms.svg" width="960" alt="Android mobile apps, Linux applications and Windows executable software" />
+
+| Platform | Development experience |
 | :--- | :--- |
 | Android | Mobile applications |
-| Linux | Desktop applications and tools |
-| Windows | Executable applications |
-
-Flutter and React Native are also part of my development toolkit.
-
-</details>
+| Linux | Applications and desktop software |
+| Windows | Standalone executable applications |
+| Cross-platform | Flutter and React Native |
 
 <details>
-<summary><strong>04 / Database management</strong></summary>
+<summary><strong>Selected projects / releases</strong></summary>
 
-Experience working with databases, organizing data and managing application data. I approach data management as part of the software development process, not as an isolated task.
+Explore my public repositories for published work. I will add project-specific screenshots and release links here as they become available.
+
+<!-- Replace with actual published projects, for example:
+- [Project name](https://github.com/YOUR_USERNAME/REPOSITORY) — what it does, platform, main technology.
+- [Download a release](https://github.com/YOUR_USERNAME/REPOSITORY/releases)
+-->
 
 </details>
 
 ## Research
 
-**In progress · MLOps and large language models**
+> [!NOTE]
+> **MLOps & Large Language Models — ongoing confidential research**
+>
+> I'm currently involved in research related to MLOps and LLMs. The details, methods and findings are not public at this stage.
 
-I'm currently involved in confidential research in this area. I'm keeping the project details, methods, datasets and findings private for now.
+## Activity
 
-## Work
+<img src="./activity.svg" width="960" alt="GitHub contribution heatmap and weekly activity, or a placeholder until a successful refresh" />
 
-My work spans mobile and desktop software, AI and experimental engineering. Public projects and releases can be explored through the repositories on this profile.
+<sub>This panel displays real GitHub contribution data only after the optional activity workflow is enabled. GitHub's native contribution graph also appears below the profile README.</sub>
 
-<!--
-When you have public projects you want to highlight, add them here.
-Use actual repository links, a one-sentence project description, and an optional screenshot.
-Never publish confidential research details here.
+## Contact
+
+Open to technical conversations about software, Rust, AI engineering, security and research.
+
+<!-- Optional public links: uncomment and replace the placeholders with your actual URLs. -->
+
+<!-- CONTACT: Replace the placeholders in the examples below, remove the comment delimiters, and delete the placeholder sentence.
+[LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN_ID/) · [Email](mailto:YOUR_PUBLIC_EMAIL) · [Portfolio](https://YOUR_PORTFOLIO_DOMAIN) · [Hugging Face](https://huggingface.co/YOUR_HF_USERNAME) · [X](https://x.com/YOUR_X_USERNAME) · [Discord](https://discord.com/users/YOUR_DISCORD_ID)
 -->
+
+LinkedIn · Email · Portfolio · Hugging Face · X · Discord — links to be added.
 
 ---
 
 <div align="center">
-
-<sub>JUNAEED AHMED / SOFTWARE · SYSTEMS · INTELLIGENCE</sub>
-
+<sub>JUNAEED AHMED / SOFTWARE · SYSTEMS · INTELLIGENCE · SECURITY</sub>
 </div>
