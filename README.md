@@ -1,1 +1,3 @@
-# Junaeed-Ahmed
+# Hi, I'm Junaeed Ahmed
+
+Developer | Python | Rust
