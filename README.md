@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.gif" alt="Junaeed Ahmed — software across platforms, models from data; Python, Rust, LLMs and MLOps. Animated orbital JA monogram." width="960" />
+<img src="./banner.svg" alt="Junaeed Ahmed — software across platforms, models from data; Python, Rust, LLMs and MLOps. Animated orbital JA monogram." width="960" />
 
 [**Field notes**](#field-notes) · [**Technical stack**](#technical-stack) · [**Engineering**](#engineering) · [**Research**](#research) · [**Work**](#work)
 
